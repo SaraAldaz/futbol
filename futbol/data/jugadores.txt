@@ -1,0 +1,5 @@
+1,James,Rodriguez,Colombia,Leon,Central
+2, Luis,Díaz,Colombia,Bayern,Delantero
+3, Leonel,Messi,Argentina,Inter,Central
+4,Cristiano,Ronaldo,Portugal,AlNassr,Delantero
+5,David,Ospina,Colombia,Nacional,Arquero
